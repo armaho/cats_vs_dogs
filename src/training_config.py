@@ -5,18 +5,16 @@ Choose them by comparing runs on the validation set.
 """
 import torch
 
-# TODO: choose the batch size and the number of epochs.
-BATCH_SIZE = None
-NUM_EPOCHS = None
+# Initial settings for a short validation trial.
+BATCH_SIZE = 32
+NUM_EPOCHS = 5
 
 
 def make_optimizer(model):
     """Return the optimizer for model.parameters()"""
-    # TODO
-    raise NotImplementedError("TODO: complete this part")
+    return torch.optim.AdamW(model.parameters(), lr=1e-3, weight_decay=0.01)
 
 
 def make_scheduler(optimizer):
     """Return a learning-rate scheduler (stepped once per epoch), or None."""
-    # TODO
-    raise NotImplementedError("TODO: complete this part")
+    return None
