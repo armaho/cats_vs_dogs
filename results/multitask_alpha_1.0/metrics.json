@@ -1,0 +1,15 @@
+{
+  "model": "MultiTaskCNN",
+  "alpha": 1.0,
+  "seed": 42,
+  "epochs": 15,
+  "best_epoch": 13,
+  "best_val_macro_f1": 0.9170232752322305,
+  "best_val_iou": 0.7727937698364258,
+  "best_val_dice": 0.860714316368103,
+  "test_accuracy": 0.9170068027210885,
+  "test_balanced_accuracy": 0.9044786741904327,
+  "test_macro_f1": 0.9049261950757134,
+  "test_iou": 0.7759063243865967,
+  "test_dice": 0.8648302555084229
+}
