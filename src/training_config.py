@@ -5,9 +5,9 @@ Choose them by comparing runs on the validation set.
 """
 import torch
 
-# Initial settings for a short validation trial.
+# Settings for the longer validation trial.
 BATCH_SIZE = 32
-NUM_EPOCHS = 5
+NUM_EPOCHS = 15
 
 
 def make_optimizer(model):
